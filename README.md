@@ -1,7 +1,7 @@
 # Hi, I'm Asif 👋  
 
-🚀 **Android & Flutter Developer | Product-Oriented Problem Solver | Open Source Contributor**  
-🛠️ Skilled in **Java, Kotlin, FLutter, Jetpack Compose, and MVVM/Clean Architecture**, with a strong focus on **scalability & UX**.  
+🚀 **Full Stack Mobile Developer | Product-Oriented Problem Solver | Open Source Contributor**  
+🛠️ Skilled in **Java, Kotlin, FLutter, Jetpack Compose, Spring Boot,Laravel and MVVM/Clean Architecture**, with a strong focus on **scalability & UX**.  
 
 
 --- 
